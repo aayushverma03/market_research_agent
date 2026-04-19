@@ -1,0 +1,1650 @@
+{
+  "metadata": {
+    "generated_at": "2026-04-19T00:00:00Z",
+    "company_name": "Project Midfield",
+    "research_scope": "feasibility",
+    "sources_count": 62,
+    "analyst_note": "Pricing figures for private competitors (Catapult Vector, SkillCorner, Driblab, Soccerment, Kitman Labs, TrackMan Football, Pixellot Air subscriptions, aiScout) remain quote-on-request; where published list prices exist (Hudl Club, Veo, Playermaker, STATSports APEX Athlete Series, Catapult One, Trace), they are captured verbatim.",
+    "last_patched": "2026-04-19",
+    "patch_source": "research/output/critique-2026-04-19.md",
+    "patch_changes": [
+      "Executive summary rewritten with pricing ladder, relationships-moat framing, and Phase 3 contingency",
+      "business_model_options[0] (B2B2C): pricing_anchors and unit_economics blocks added",
+      "business_model_options[1] (D2C): AED 39 tier retired, entry AED 59–69 + Premium AED 99, unit_economics block added",
+      "business_model_options[3] (Hybrid): pricing_anchors + unit_economics cross-reference",
+      "partnership_pipeline_legend added; pipeline_status = Named tagged on every partnership entry",
+      "Regulatory fragmentation risk mitigation reframed: architecture = table stakes, relationships = moat",
+      "Recommendations 3, 7, 10 rewritten to match MD",
+      "Phase 3 tripwire object added under go_to_market_phases"
+    ]
+  },
+  "executive_summary": "Question. Can a UAE-incorporated football analytics venture — built around performance testing, computer-vision video analysis, and wearable/health integration — launch profitably in the UAE, scale into Saudi and the wider GCC, and expand globally? Answer: yes, with a specific wedge, a specific regulatory architecture, and a capital-contingent Phase 3. The venture. Project Midfield is a pre-launch, UAE-headquartered platform for players aged 10+ across amateur, semi-pro, and elite tiers. Users self-register via a mobile app; distribution is D2C with an academy B2B2C overlay. ADGM is the working-default entity; Saudi is Phase 2, Europe Phase 3 (conditional), Asia Phase 4. Why now. The category consolidated at the elite infrastructure tier in late 2025 (Sony acquired STATSports for a reported USD 85M in October 2025; SkillCorner raised USD 60M from Silversmith in December 2025) and reopened at the academy / player-facing tier Midfield targets. The integrated tests + video + health stack is structurally under-served in MENA and across large pockets of Europe. Recommended wedge. B2B2C academy subscription on a three-tier price ladder: pilot AED 25–35/player/month (first two academies, 12-month convertible), market AED 45–60/player/month post-case-study, stretch AED 80 only for tier-one international brand academies. Bundled with a D2C freemium app: 14-day free trial → entry AED 59–69/month → Premium AED 99/month. The earlier AED 39 tier is retired — unit economics were too thin after CV inference, payment processing, and middleware fees. In Saudi, sit beneath Grintafy's discovery layer (partner, not compete). Biggest risk. Regulatory fragmentation, not competition — but the moat it creates is the relationships the compliance unlocks, not the compliance itself. A Series-A-funded competitor can replicate parental-consent flows, age-gating, tenant partitioning, SDAIA SCCs, and GDPR-K in two to three quarters. What they cannot replicate on that timeline is the UAE FA safeguarding co-sign, the Mahd Academy endorsement, the SAFF federation trust, and academy director relationships — provided Midfield lands them first. The fragmentation itself is real: UAE health data sits outside PDPL under Federal Law 2/2019; Saudi PDPL classifies health data as sensitive with SDAIA-enforced residency; GDPR sets digital-consent age at 13–16 by member state; wearable OEMs each impose their own minor-consent flows. Architecting once for the strictest regime (ADGM DPR 2021 + GDPR-K + Saudi PDPL sensitive-data) is the single decision that must be locked before Phase 0 incorporation. Architecture is table stakes; regulated relationships are the moat. Phase 3 call. Europe over Asia, but contingent. The directional case for Europe (higher ARPU, academy-grade forcing function, GDPR portability, European logos help capital-raising narrative) holds. But Europe entry adds roughly USD 2–3M of burn on top of the USD 3–5M Phase 0–2 envelope, implying a Series A close before Phase 3 opens in a category whose funding compressed 64.6% YoY per Tracxn. Phase 3 Europe is therefore a contingent call at Month 15 against a written tripwire: (i) Phase 1 ARR ≥ AED 275k mid-case and Phase 2 Saudi revenue run-rate ≥ AED 200k/month, (ii) at least one European academy LOI signed, and (iii) a credible Series A term sheet ≥ USD 8M or strategic capital line. Tripwire miss = Saudi-deepening or Phase 4 Asia pull-forward. This month. Open a warm conversation with Grintafy's CEO via Wa'ed Ventures; price a 3-month pilot with La Liga Academy UAE or MBZ Football Academy at AED 25–35 with written conversion to market rate after two case studies; settle the 'wellness' vs 'clinical-grade' health-module positioning at Board level; and define the Phase 3 tripwire in writing before Phase 0 capital is committed.",
+  "market_analysis": {
+    "global_market_size_usd": "Global sports analytics market sized between USD 2.29bn (MarketsandMarkets, 2025) and USD 5.79bn (Fortune Business Insights, 2025) depending on scope definition; the range reflects narrow-analytics vs broader sports-tech envelopes. Global AI-in-sports valued USD 1.2bn in 2024 (GMI) and USD 1.03bn in 2024 (FC Barcelona Innovation Hub), growing ~15–17% CAGR.",
+    "growth_rate_cagr": "13.5% – 24.3% across sources; converge on ~15–20% through 2030 (MarketsandMarkets 15.7% to USD 4.75bn by 2030; Fortune 20.5% to USD 31.1bn by 2034; Precedence 20.6% to USD 29.75bn by 2034).",
+    "key_trends": [
+      "Consolidation into the elite tier: Sony/STATSports October 2025 (reported ~USD 85M); SkillCorner USD 60M growth from Silversmith December 2025; Hudl-Wyscout 2019 still the reference M&A in this space.",
+      "Infrastructure layer pulling away from the app layer: SkillCorner's 300+ organizations and 180+ competitions, Catapult's 5,000+ teams and USD 116.5M FY25 revenue (16.5% YoY), Pixellot's ~USD 75M run-rate and 30,000+ camera installs — the 'plumbing' is being standardized, forcing new entrants to differentiate at the player-facing end, not the infrastructure end.",
+      "Women's football becoming a commercial layer, not a charity line: WSL's multi-year Kitman Labs deal (September 2025) covers every BWSL + BWSL2 club; Nike + Sportable connected-ball partnership live in BWSL as the first league deployment globally.",
+      "FIFA 2026 World Cup and Lenovo's 'Football AI Pro' setting end-user expectation for AI UX across the entire football stack — raises table stakes on analytics explainability.",
+      "Player-data rights activism: SkillCorner publicly enabling individual player data access on request — likely precursor to a broader norm of player-portable data (relevant for Midfield's D2C data-export story).",
+      "Vision 2030 sports capital deployment: PIF USD 51bn deployed in sports since 2016; Saudi sports market projected USD 22bn by 2030; SPL-Globant competition management deal (May 2025) signals digital-first procurement at federation level.",
+      "Youth-sports M&A wave in 2025 (Sportico): PE, family offices, team owners validating youth sports as a standalone investable category for the first time — increases multiples on category entrants that can show academy-level recurring revenue."
+    ],
+    "mena_market_snapshot": {
+      "size_estimate": "MEA sports technology market USD 872.5M in 2023 projected to USD 3.38bn by 2030 at 22.9% CAGR (Grand View Research). Saudi Arabia leads at USD 1.1bn projected by 2030 (21.8% CAGR). UAE football vertical sized USD 153M in 2024 projected USD 208M by 2033 (3.5% CAGR — narrower footballing segment, not the broader tech envelope).",
+      "uae_specific_notes": "UAE FA received AFC President's Gold Recognition for Grassroots Football (October 2025). Dubai Open Football Academies Championship 2025 ran 600 teams and 12,000 players. LaLiga Academy UAE passed 1,000 registered players in 2022; Juventus Academy Dubai/Sharjah now ~1,500 players/year. Five international brand academies operate in UAE (Barcelona, Manchester City, Juventus, AC Milan, Real Madrid) providing a dense B2B2C pipeline. Dubai Sports Sector Strategic Plan 2033 launched November 2025. LEVEL UP Sports Tech Expo launched August 2025 — DSC-endorsed distribution channel for new entrants.",
+      "growth_drivers": [
+        "Vision 2030 capital deployment and FIFA 2034 host-country preparation in Saudi Arabia (USD 51bn deployed in sports since 2016; USD 453M allocated to 2024–2025 sports initiatives alone).",
+        "UAE Ministry of Sports Digital Transformation and Sports Innovation Platform (March 2025) and Dubai Sports Sector Strategic Plan 2033 (November 2025) creating top-down procurement tailwinds.",
+        "Demographic base: Saudi ~60% under 30, UAE ~70% expatriate population with high football consumption intensity, UAE FA girls school league enrolling 77,000 girls (Saudi) as a parallel expansion lane.",
+        "Dense academy network in Dubai + Abu Dhabi (5+ tier-one international brand academies), each a discrete B2B2C pilot slot.",
+        "Government-owned accelerator capacity (Saudi Sports Tech Accelerator at Saudi Electronic University, ADGM HealthTech cluster, DIFC Innovation Hub) providing non-dilutive funding and soft-landing for entrants."
+      ]
+    }
+  },
+  "competitors": [
+    {
+      "name": "Hudl",
+      "hq_country": "USA (Nebraska)",
+      "target_segment": "academy | elite | amateur — full stack; owns Wyscout at scouting-database layer",
+      "pricing_model": "Tiered annual team licenses: Bronze USD 400/team/yr, Silver USD 1,000/team/yr, Gold USD 1,600/team/yr. Hudl Assist video-tagging add-on USD 250–1,700/team/season. Enterprise/federation pricing quote-on-request.",
+      "key_features": [
+        "Video upload, tagging, analytics, sharing",
+        "Wyscout scouting database for professional clubs",
+        "Integrated communication tools between coaches/players",
+        "Full-roster support for academies through senior teams"
+      ],
+      "strengths": [
+        "~3.5M customers (end-2024); ~USD 730M revenue 2024",
+        "Wyscout integration gives scouting-database moat",
+        "Transparent club pricing (rare in this category)"
+      ],
+      "weaknesses": [
+        "Team-centric, not player-centric — weak D2C angle",
+        "US-heavy distribution; European football coverage via Wyscout but less in grassroots player-facing apps",
+        "No native wearable/health integration layer"
+      ],
+      "funding_status": "Private, profitable, majority-held by Bain Capital (since 2020 recapitalization).",
+      "mena_presence": "partial — Wyscout used by MENA pro clubs; no dedicated MENA field team or academy program surfaced in research.",
+      "source_urls": [
+        "https://www.hudl.com/pricing/club/hudl/football",
+        "https://getlatka.com/companies/hudl",
+        "https://www.hudl.com/blog/the-inside-view-of-hudls-wyscout-acquisition"
+      ]
+    },
+    {
+      "name": "Veo Technologies",
+      "hq_country": "Denmark",
+      "target_segment": "academy | amateur | grassroots — portable AI camera + platform",
+      "pricing_model": "Camera hardware USD 899 one-time. Subscriptions GBP 395–895/year (~USD 495–1,120) depending on tier. Add-ons: Veo Live streaming from USD 12/month, Veo Analytics from USD 26/month, Player Spotlight from USD 33/month.",
+      "key_features": [
+        "Portable AI camera captures full match without operator",
+        "Auto-edit, sharing, clip export",
+        "Player Spotlight for individual player views"
+      ],
+      "strengths": [
+        "25,000+ clubs deployed globally; USD 37.2M revenue 2025",
+        "USD 115M total funding across 5 rounds (Series C 2022 with Chr. Augustinus Fabrikker, Courtside VC)",
+        "Hardware unit economics plus recurring software"
+      ],
+      "weaknesses": [
+        "Camera must be team-owned (USD 899 + ongoing) — friction for pure D2C players",
+        "Analytics depth trails Catapult/SkillCorner at elite tier",
+        "Dedicated MENA field presence limited"
+      ],
+      "funding_status": "USD 115M total raised including USD 80M Series C June 2022.",
+      "mena_presence": "partial — Veo-Grintafy-Sportify partnership announced; distribution growing but not MENA-HQ'd.",
+      "source_urls": [
+        "https://www.veo.com/en-us/pricing",
+        "https://techcrunch.com/2021/01/06/veo-raises-25m-for-ai-based-cameras-that-record-and-analyze-football-and-other-team-sports/",
+        "https://getlatka.com/companies/veo.co",
+        "https://www.veo.com/en-us/article/veo-technologies-partners-with-sportify-grintafy"
+      ]
+    },
+    {
+      "name": "Pixellot",
+      "hq_country": "Israel",
+      "target_segment": "youth | high school | academy | grassroots broadcast",
+      "pricing_model": "Hardware + annual subscription (figures on request). USD 35M raised May 2025 (PSG Equity USD 15M + USD 20M venture debt) following USD 161M Series D 2022. Pixellot Air NXT portable retail ~USD 2,000–3,500 *[assumption — retailer listing varies]*.",
+      "key_features": [
+        "AI-powered fixed and portable cameras",
+        "Automatic streaming, tagging, clips",
+        "Panoramic / auto-follow play capture"
+      ],
+      "strengths": [
+        "30,000+ camera installations worldwide; 16,000 US high schools served",
+        "~USD 75M annual revenue run-rate by April 2025 (up from USD 25.7M June 2024)",
+        "Multi-sport — 14 sports covered; 2.5M production hours in 2025"
+      ],
+      "weaknesses": [
+        "School-stadium-installation heavy — not player-app native",
+        "Hardware dependence on physical facility",
+        "Less relevant where training venues are not fixed"
+      ],
+      "funding_status": "USD 218M total across 7 rounds from 37 investors.",
+      "mena_presence": "partial — deployment logos not specifically surfaced for UAE/Saudi football; PlayOn Sports partnership is US-centric.",
+      "source_urls": [
+        "https://youthsportsbusinessreport.com/pixellot-raises-35m-to-scale-ai-powered-game-capture-across-youth-and-high-school-sports/",
+        "https://getlatka.com/companies/pixellot.tv"
+      ]
+    },
+    {
+      "name": "Catapult Sports",
+      "hq_country": "Australia (ASX-listed)",
+      "target_segment": "elite | pro | tier-one academy",
+      "pricing_model": "Catapult One (entry/consumer): USD 180 per player/year, minimum 10 players, 2-year commit. Vector (pro-grade GPS) pricing quote-on-request; industry convention USD 800–2,500 per-unit-per-year for pro teams *[assumption]*.",
+      "key_features": [
+        "GPS + wearable performance tracking",
+        "Integrated video analysis (Catapult SBG acquired 2021)",
+        "Premier League / NFL / EPL / NRL elite footprint"
+      ],
+      "strengths": [
+        "5,000+ teams including 4,600 elite pro/collegiate",
+        "USD 116.5M FY25 revenue (16.5% YoY); ACV USD 115.8M; 95% ACV retention; 8% ACV per pro team YoY",
+        "ASX-listed — pricing/retention disclosures give rare transparency"
+      ],
+      "weaknesses": [
+        "Elite-only optics — too expensive for grassroots or youth D2C",
+        "Hardware-led; slower SW iteration vs CV-native competitors",
+        "Competition from Sony-STATSports bundle now that Sony is aggregating"
+      ],
+      "funding_status": "ASX-listed (CAT); market cap ~USD 1bn; USD 126M trailing-12-month revenue Sept 2025.",
+      "mena_presence": "partial — pro-club deployments in region but no MENA-HQ field team; not an academy/D2C player.",
+      "source_urls": [
+        "https://us-store.catapultsports.com/products/catapult-one-team-football",
+        "https://www.catapult.com/pricing",
+        "https://pitchbook.com/profiles/company/56236-96"
+      ]
+    },
+    {
+      "name": "STATSports (Sony Group)",
+      "hq_country": "Northern Ireland (UK)",
+      "target_segment": "elite | pro | amateur D2C (APEX Athlete Series)",
+      "pricing_model": "APEX Athlete Series D2C one-time USD 199.99 (sale) / MSRP ~USD 299 — includes app access, no subscription. Pro team pricing quote-on-request.",
+      "key_features": [
+        "GPS + 4G-enabled wearables",
+        "24-metric standard telemetry, 4.5M data points/hour",
+        "APEX Athlete Series D2C path"
+      ],
+      "strengths": [
+        "800+ top pro clubs (Arsenal, Liverpool, PSG), national teams (England, Portugal, Brazil)",
+        "Acquired by Sony October 2025 (reported ~USD 85M, majority stake) — aggregator ambition confirmed",
+        "Owns one of the few functioning D2C wearable paths in football"
+      ],
+      "weaknesses": [
+        "Vest-wearable form factor lower adoption at youth/amateur levels than phone-native app solutions",
+        "Post-Sony, enterprise/optical bundling likely crowds out solo D2C motion"
+      ],
+      "funding_status": "Majority acquired by Sony October 2025.",
+      "mena_presence": "partial — pro-club use cases in region; no dedicated MENA youth/academy program surfaced.",
+      "source_urls": [
+        "https://statsports.com/apex-athlete-series",
+        "https://www.sony.co.jp/en/news-release/202510/25-037E/",
+        "https://regensports.substack.com/p/sports-tech-weekly-sony-acquires"
+      ]
+    },
+    {
+      "name": "Playermaker",
+      "hq_country": "UK",
+      "target_segment": "youth | amateur | academy | D2C",
+      "pricing_model": "Hardware bundle USD 199–249 (retail variances) + USD 149/year subscription auto-renew for app + analytics + cloud.",
+      "key_features": [
+        "Boot-mounted bilateral sensors",
+        "Foot-to-ball interactions, ball release time, technical metrics",
+        "Mobile app with coach/parent dashboards"
+      ],
+      "strengths": [
+        "Closest existing player-facing D2C wearable + app bundle in football",
+        "CITYPLAY spinoff expands IP footprint",
+        "Price point viable for amateur families"
+      ],
+      "weaknesses": [
+        "Mounts on footwear — requires equipment compliance at academy level",
+        "Subscription complaints and app sync delays in 2025 reviews",
+        "No video / CV module; no wearable-health integration"
+      ],
+      "funding_status": "Private; funding status not publicly detailed post-2024.",
+      "mena_presence": "no — no MENA field team or dedicated program surfaced.",
+      "source_urls": [
+        "https://www.playermaker.com/products/playermaker",
+        "https://playermakersupport.zendesk.com/hc/en-us/articles/5757768436497-Playermaker-s-subscription-terms",
+        "https://www.accessnewswire.com/newsroom/en/sports-leisure-and-entertainment/playermaker-reviews-2025-honest-pros-cons-complaints-pricing-and-i-1090449"
+      ]
+    },
+    {
+      "name": "SkillCorner",
+      "hq_country": "France (Paris)",
+      "target_segment": "elite | pro | federation (B2B infrastructure)",
+      "pricing_model": "Enterprise B2B, quote-on-request. Broadcast-tracking data API (Data On Demand, Game Intelligence) licensed per-competition/per-organization.",
+      "key_features": [
+        "Broadcast-feed single-camera CV tracking",
+        "Contextual scouting and defensive performance products",
+        "Covers 180+ competitions; 300+ client organizations"
+      ],
+      "strengths": [
+        "USD 60M growth investment from Silversmith Capital Partners (December 2025)",
+        "Public stance on individual player data access (player-rights positioning)",
+        "Infrastructure-layer defensibility"
+      ],
+      "weaknesses": [
+        "No direct consumer or academy motion",
+        "North-American expansion still early-phase",
+        "Serves analysts and scouts — not players directly"
+      ],
+      "funding_status": "USD 60M December 2025 growth round (Silversmith Capital Partners). Operates from Paris with ~100+ staff.",
+      "mena_presence": "partial — J-League and Asian league coverage; MENA league coverage less documented.",
+      "source_urls": [
+        "https://skillcorner.com/us/articles/skillcorner-x-silversmith",
+        "https://www.businesswire.com/news/home/20251217177227/en/SkillCorner-Announces-$60-Million-Growth-Investment-from-Silversmith-Capital-Partners",
+        "https://skillcorner.com/us/articles/player-data-access"
+      ]
+    },
+    {
+      "name": "aiScout (ai.io)",
+      "hq_country": "UK",
+      "target_segment": "player-facing D2C scouting + academy/club licensing",
+      "pricing_model": "Free to players. Clubs pay annual license: top clubs (Chelsea-tier) 'six figures/yr' (GBP); smaller clubs 'a few thousand GBP/yr'. Aligned with Project Midfield's proposed B2B2C motion.",
+      "key_features": [
+        "Player records drills in-app, AI scores performance",
+        "Clubs access scored-player pipeline",
+        "Partnerships with Chelsea FC, Burnley, MLS"
+      ],
+      "strengths": [
+        "Direct precedent for player-facing scouting D2C at tier-one club scale",
+        "MLS league-wide partnership (2022) de-risked US path",
+        "First mover in CV-from-phone scoring at scale"
+      ],
+      "weaknesses": [
+        "Scouting-only — no wearable/health layer",
+        "Limited published pricing transparency",
+        "Positioned primarily as scouting pipeline, not player-development tool"
+      ],
+      "funding_status": "Private; no recent large-round disclosures captured.",
+      "mena_presence": "no — no surfaced MENA partnership.",
+      "source_urls": [
+        "https://www.cnn.com/2024/03/01/tech/aiscout-app-soccer-scouting-spc-intl",
+        "https://www.ai.io/aiscout",
+        "https://en.wikipedia.org/wiki/AiScout"
+      ]
+    },
+    {
+      "name": "Kitman Labs",
+      "hq_country": "Ireland / USA",
+      "target_segment": "federation | league | elite academy (athlete management / performance intelligence)",
+      "pricing_model": "Federation-scale licensing; quote-on-request. PL academy-wide deployment, MLS/MLS NEXT/MLS NEXT Pro expanded April 2025, WSL/WSL2 deployment September 2025.",
+      "key_features": [
+        "Athlete management system (AMS) + performance intelligence platform",
+        "Unifies medical, coaching, sports science, player care",
+        "Cross-tier deployment architecture"
+      ],
+      "strengths": [
+        "Direct federation-licensing playbook (PL Academies, MLS, WSL)",
+        "Reference for any federation-licensing move Midfield might pursue",
+        "Women's-football deployment sets tender benchmark"
+      ],
+      "weaknesses": [
+        "B2B-only; no player-facing D2C angle",
+        "Sales cycles long (18–30 months to federation close *[assumption — typical for AMS category]*)"
+      ],
+      "funding_status": "Private; strategic investment from Guinness Asset Management and others historically.",
+      "mena_presence": "no — no public MENA federation deployment surfaced.",
+      "source_urls": [
+        "https://www.kitmanlabs.com/news/player-welfare-care-and-development-infrastructure-for-wsl/",
+        "https://www.insideworldfootball.com/2025/04/17/mls-bets-kitman-labs-partnership-modernise-player-development/",
+        "https://www.premierleague.com/en/news/3750826"
+      ]
+    },
+    {
+      "name": "Grintafy",
+      "hq_country": "Saudi Arabia (Jeddah); Egypt since 2021",
+      "target_segment": "amateur | youth | semi-pro D2C + marketplace; federation partnerships",
+      "pricing_model": "Revenue model not disclosed publicly. Likely mix of club/federation licensing, G-Coin virtual currency monetization, WFS Riyadh rights monetization. Consumer app free.",
+      "key_features": [
+        "Talent-discovery marketplace",
+        "AI match/drill features, G-Coin virtual currency",
+        "Verified-player profile surfacing to scouts/clubs"
+      ],
+      "strengths": [
+        "2.0–2.5M registered users (dominant MENA footprint)",
+        "SAFF partnership; Al-Ittihad, Al-Wehda, West Ham United, Cadiz FC, Sevilla FC partnerships",
+        "Exclusive talent-discovery partner WFS Riyadh (3-year deal)",
+        "Landmark Group, Wa'ed Ventures, Chiliz investors — retail + Aramco + Web3 channel combined"
+      ],
+      "weaknesses": [
+        "USD 3.35M total capital raised — cannot outbuild serious CV/health IP",
+        "Web3/token emphasis via Chiliz could complicate integrations with minor data",
+        "Scouting-marketplace positioning does not address performance-test or health-data gaps"
+      ],
+      "funding_status": "USD 3.35M total across 4 rounds (latest seed Dec 2024, undisclosed amount).",
+      "mena_presence": "yes — primary MENA incumbent; Americas expansion via Soccerex Miami announced.",
+      "source_urls": [
+        "https://www.menabytes.com/grintafy-seed/",
+        "https://www.arabnews.com/node/1858646/business-economy",
+        "https://sevillafcacademy.com/en/sevilla-fc-and-grintafy-announce-a-strategic-agreement-for-the-development-of-football-talent-in-saudi-arabia/",
+        "https://pitchbook.com/profiles/company/434902-51"
+      ]
+    },
+    {
+      "name": "TrackMan Football",
+      "hq_country": "Denmark",
+      "target_segment": "elite | academy — set-piece/ball-flight precision training",
+      "pricing_model": "Quote-on-request; TrackMan Golf equivalent pricing ranges USD 20,000–30,000 per unit + software, giving an upper-bound anchor for football hardware-radar pricing *[assumption based on TrackMan category convention]*.",
+      "key_features": [
+        "Radar-based ball and player tracking",
+        "High-precision kick analysis",
+        "Training drill library with radar-validated metrics"
+      ],
+      "strengths": [
+        "World-class precision; brand reputation from golf carries over",
+        "Trusted by professional clubs"
+      ],
+      "weaknesses": [
+        "Hardware-radar dependency; not mobile-native",
+        "Specialized training use case, not full-match analytics"
+      ],
+      "funding_status": "Private; parent TrackMan A/S profitable.",
+      "mena_presence": "partial — installations at elite clubs in region not documented in surface research.",
+      "source_urls": [
+        "https://www.trackman.com/football",
+        "https://english-programs.sportsdatacampus.com/football-video-analysis-software/"
+      ]
+    },
+    {
+      "name": "Driblab",
+      "hq_country": "Spain (Madrid)",
+      "target_segment": "elite | pro recruitment / scouting",
+      "pricing_model": "Consultancy-based, custom pricing; driblabPRO analytics platform; quote-on-request.",
+      "key_features": [
+        "Scouting, recruitment, performance support",
+        "Broad league footprint",
+        "driblabPRO bespoke analytics UI"
+      ],
+      "strengths": [
+        "Over a dozen major national and international tournament clients",
+        "Strong Iberian and Latin American league depth"
+      ],
+      "weaknesses": [
+        "Consultancy motion — not productized at scale",
+        "Not a player-facing layer"
+      ],
+      "funding_status": "Private; funding not publicly disclosed.",
+      "mena_presence": "no — not surfaced.",
+      "source_urls": [
+        "https://www.driblab.com/",
+        "https://www.driblab.com/clubs"
+      ]
+    },
+    {
+      "name": "Soccerment (XVALUE)",
+      "hq_country": "Italy",
+      "target_segment": "club recruitment, player valuation",
+      "pricing_model": "B2B; quote-on-request.",
+      "key_features": [
+        "Player valuation and scouting AI",
+        "XVALUE analytics suite",
+        "Development tracking"
+      ],
+      "strengths": [
+        "Valuation-focused differentiates in crowded scouting market",
+        "European scouting-network coverage"
+      ],
+      "weaknesses": [
+        "Primarily analyst-facing",
+        "Limited public growth data"
+      ],
+      "funding_status": "Private.",
+      "mena_presence": "no.",
+      "source_urls": [
+        "https://soccerment.com/"
+      ]
+    },
+    {
+      "name": "StepOut",
+      "hq_country": "India (also listed Europe)",
+      "target_segment": "youth | academy | IFL partnership",
+      "pricing_model": "Affordable youth-focused; public pricing not disclosed.",
+      "key_features": [
+        "AI video match analysis, 400+ datapoints per match",
+        "IFL (Indian Football League) partnership",
+        "UAE-India Startup Series 2025 Top 20"
+      ],
+      "strengths": [
+        "Direct partnership with IFL gives national league distribution",
+        "Low-cost youth positioning aligns with Indian ARPU"
+      ],
+      "weaknesses": [
+        "Low published ARPU envelope",
+        "No wearable/health layer"
+      ],
+      "funding_status": "Early-stage; funding not publicly disclosed.",
+      "mena_presence": "partial — UAE-India Startup Series participation; not MENA-HQ'd.",
+      "source_urls": [
+        "https://www.stepout.ai/en/blog-post/stepout-x-ifl-powering-the-future-of-indian-football-with-ai-analytics"
+      ]
+    },
+    {
+      "name": "Trace (TraceUp)",
+      "hq_country": "USA",
+      "target_segment": "youth | amateur — consumer AI sports camera",
+      "pricing_model": "Camera lease bundled with subscription: Highlights Basic USD 180/yr, Highlights Pro USD 300/yr. 3-year TCO USD 7,295. Hardware upgrade included.",
+      "key_features": [
+        "Auto-record, AI highlights",
+        "PlayerFocus and PlayerCam individual player views",
+        "Minnesota Youth Soccer and club partnerships"
+      ],
+      "strengths": [
+        "Aggressive youth-club partnership motion",
+        "Rolling hardware upgrade in subscription (rare)"
+      ],
+      "weaknesses": [
+        "US-centric",
+        "Camera hardware dependency"
+      ],
+      "funding_status": "Private.",
+      "mena_presence": "no.",
+      "source_urls": [
+        "https://traceup.com/",
+        "https://www.reeplayer.com/blog/youth-soccer-camera-comparison-2025-reeplayer-vs-veo-vs-trace-complete-buyer-s-guide"
+      ]
+    },
+    {
+      "name": "TOCA Football",
+      "hq_country": "USA",
+      "target_segment": "amateur | youth — physical training facilities + app",
+      "pricing_model": "Facility session fees + MyTOCA app. App free with session. MLS Skills Showcase (annual, 22 US centers).",
+      "key_features": [
+        "Bespoke TOCA Touch Trainer ball machine",
+        "MyTOCA app: baselines, leaderboards, player card",
+        "MLS Skills Showcase pipeline"
+      ],
+      "strengths": [
+        "Physical + digital hybrid gives strong retention",
+        "MLS Skills Showcase delivers scouting narrative"
+      ],
+      "weaknesses": [
+        "Requires physical facility footprint",
+        "Not directly reproducible in UAE without real-estate partner"
+      ],
+      "funding_status": "Private; strategic investors include MLS.",
+      "mena_presence": "no.",
+      "source_urls": [
+        "https://www.tocafootball.com/mytoca",
+        "https://www.tocafootball.com/"
+      ]
+    },
+    {
+      "name": "KINEXON Sports",
+      "hq_country": "Germany",
+      "target_segment": "elite | pro RTLS (real-time location system) for indoor + outdoor",
+      "pricing_model": "Enterprise B2B; quote-on-request.",
+      "key_features": [
+        "Chip-based player and ball tracking",
+        "Indoor precision (basketball, handball) + outdoor football"
+      ],
+      "strengths": [
+        "Used in Bundesliga match-ball tracking, NBA",
+        "Multi-sport technology stack"
+      ],
+      "weaknesses": [
+        "Premium-only; not relevant at academy/D2C tier"
+      ],
+      "funding_status": "Private.",
+      "mena_presence": "no (not surfaced).",
+      "source_urls": [
+        "https://kinexon-sports.com/sports/football/"
+      ]
+    },
+    {
+      "name": "Afriskaut",
+      "hq_country": "Pan-African (Nigeria → Ghana → Morocco → Algeria rollout)",
+      "target_segment": "youth | amateur — African scouting pipeline",
+      "pricing_model": "Consumer app free; club licensing model presumed.",
+      "key_features": [
+        "AI-driven scouting platform",
+        "Nigeria Nationwide League One partnership",
+        "Afriskaut 2.0 launched March 2025 at Viareggio Cup"
+      ],
+      "strengths": [
+        "Only Pan-African incumbent with this thesis",
+        "Export-African-talent-to-Europe positioning"
+      ],
+      "weaknesses": [
+        "Limited capital base",
+        "Regulatory complexity across rollout countries"
+      ],
+      "funding_status": "Early stage.",
+      "mena_presence": "partial — Morocco and Algeria on rollout plan (MENA-adjacent).",
+      "source_urls": [
+        "https://the49thstreet.com/afriskaut-future-of-african-football-scouting/",
+        "https://www.afriskaut.com/en/"
+      ]
+    },
+    {
+      "name": "KoraStats",
+      "hq_country": "Egypt",
+      "target_segment": "African league data, tagging, video",
+      "pricing_model": "B2B quote-on-request.",
+      "key_features": [
+        "Match analysis, tagging, scouting, video",
+        "Leagues covered: South Africa, Morocco, Ghana, Ivory Coast"
+      ],
+      "strengths": [
+        "MENA-adjacent coverage",
+        "Egypt operational base relevant to Saudi-Egypt Grintafy footprint"
+      ],
+      "weaknesses": [
+        "B2B analyst-facing only",
+        "No player-facing layer"
+      ],
+      "funding_status": "Private.",
+      "mena_presence": "yes — Egypt-HQ; MENA league coverage.",
+      "source_urls": [
+        "https://www.korastats.com/site/blog"
+      ]
+    },
+    {
+      "name": "SOCCERBEE",
+      "hq_country": "South Korea",
+      "target_segment": "amateur D2C GPS wearable",
+      "pricing_model": "Hardware + app; pricing not disclosed in English sources.",
+      "key_features": [
+        "GPS wearable for amateurs",
+        "Expanding to UK and Japan"
+      ],
+      "strengths": [
+        "Founded 2019; product-market fit in Korean amateur segment"
+      ],
+      "weaknesses": [
+        "Hardware-led; narrow thesis",
+        "Not competitive at academy tier"
+      ],
+      "funding_status": "Private.",
+      "mena_presence": "no.",
+      "source_urls": [
+        "https://koreatechdesk.com/soccerbee-gps-solution-provides-amateur-soccer-players-with-reliable-data-driven-solutions-to-better-their-game"
+      ]
+    },
+    {
+      "name": "Fitogether (OHCOACH)",
+      "hq_country": "South Korea",
+      "target_segment": "elite | academy — hybrid wearable + optical",
+      "pricing_model": "B2B; quote-on-request.",
+      "key_features": [
+        "Wearable-optical hybrid system",
+        "Aspire Academy Qatar strategic partnership (2025)",
+        "Ball position, possession, team formation estimation"
+      ],
+      "strengths": [
+        "Aspire Academy (Qatar) validates in MENA",
+        "Hybrid architecture anticipates category direction"
+      ],
+      "weaknesses": [
+        "Regional distribution outside Korea/Japan still early",
+        "Limited public pricing data"
+      ],
+      "funding_status": "Private.",
+      "mena_presence": "yes — Aspire Academy Qatar partnership.",
+      "source_urls": [
+        "https://www.gulf-times.com/article/683643/qatar/aspire-academy-fitogether-kick-off-global-partnership"
+      ]
+    },
+    {
+      "name": "Sportable",
+      "hq_country": "UK",
+      "target_segment": "professional league — connected ball",
+      "pricing_model": "League/brand partnership; WSL/Nike multi-year deal.",
+      "key_features": [
+        "Connected ball sensor",
+        "First league deployment in BWSL with Nike (2026-27 expansion planned)"
+      ],
+      "strengths": [
+        "First-mover in connected-ball at league scale",
+        "Nike strategic partnership amplifies"
+      ],
+      "weaknesses": [
+        "Hardware-embedded — requires ball standardization at league level",
+        "Not a player-facing product"
+      ],
+      "funding_status": "Private.",
+      "mena_presence": "no.",
+      "source_urls": [
+        "https://www.wslfootball.com/news/wsl-football-and-nike-launch-new-data-driven-era",
+        "https://justwomenssports.com/reads/wsl-sportable-connected-smart-soccer-ball-nike-partnership-2026/"
+      ]
+    }
+  ],
+  "business_model_options": [
+    {
+      "model_name": "B2B2C academy subscription",
+      "description": "Academy pays a per-player-per-month fee. Players access the app as part of academy membership. Academy consumes coach/aggregated dashboards.",
+      "revenue_streams": [
+        "Per-player-per-month subscription on a three-tier ladder: pilot AED 25–35 (first two academies, 12-month convertible), market AED 45–60 (default post-case-study), stretch AED 80 (tier-one international brands only)",
+        "Implementation fee (optional, AED 8–15k) for tier-one onboarding + custom dashboard work",
+        "Annual prepay discount 10–15% (encourages commitment and reduces churn)"
+      ],
+      "pros": [
+        "Recurring revenue with academy logo leverage",
+        "Player-data quality controlled via structured coach sessions",
+        "Scale via multi-academy case studies",
+        "Directly follows aiScout's validated playbook (tier-one clubs six-figures GBP/yr down to a few thousand for grassroots)"
+      ],
+      "cons": [
+        "Academy sales cycles 3–6 months",
+        "Pilot-end churn risk (see launch plan risk register)",
+        "Academy may negotiate exclusivity that blocks D2C in catchment"
+      ],
+      "fit_for_uae_launch": "high",
+      "fit_for_global_expansion": "high",
+      "example_companies_using_this": [
+        "aiScout",
+        "Catapult One (Team tier)",
+        "Kitman Labs (federation-scale)"
+      ],
+      "pricing_anchors": {
+        "pilot_price_aed_per_player_month": "25–35",
+        "market_price_aed_per_player_month": "45–60",
+        "stretch_price_aed_per_player_month": "80 (tier-one international only)",
+        "convert_pilot_to_market_trigger": "two reference-academy case studies signed",
+        "notes": "Headline AED 60 anchor is a 15–20x ARPU lift over Hudl Gold and sits at/above Catapult One's USD 180/player/year (~AED 55/month) — competing with ASX-listed incumbent consumer tier without brand or deployed cases. Lead with pilot; convert post-case-study."
+      },
+      "unit_economics": {
+        "assumed_cohort": "200 players per academy, 3 academies in Phase 1",
+        "arpu_per_user_per_year": {
+          "pilot_aed": 360,
+          "market_aed": 720,
+          "stretch_aed": 960
+        },
+        "gross_margin_percent_assumption": {
+          "pilot": "60",
+          "market": "65",
+          "stretch": "68",
+          "note": "CV infra + middleware + hosting + payment processing 30–35%"
+        },
+        "cac_per_academy_aed_assumption": "30000–60000 founder-led; rises to 90000–150000 when sales rep replaces founder (Phase 2+)",
+        "payback_months": {
+          "pilot": "~12",
+          "market": "~6",
+          "stretch": "~5"
+        },
+        "annual_churn_percent_assumption": {
+          "pilot_end": "25–35 (flagged risk in §8)",
+          "post_pilot": "20–30"
+        },
+        "ltv_per_academy_aed": {
+          "pilot": "~117000",
+          "market": "~234000",
+          "stretch": "~336000"
+        },
+        "ltv_to_cac_ratio": {
+          "pilot": "~2.6 (thin — pilot is conversion mechanism, not profit)",
+          "market": "~5 (healthy)",
+          "stretch": "~7"
+        },
+        "validation_required": "Pre-Phase 1: 4-week pricing dialogue with 3–5 UAE academy directors to confirm willingness at pilot and market tiers"
+      }
+    },
+    {
+      "model_name": "D2C freemium app",
+      "description": "Player downloads app, free tier gives limited performance tests + limited video uploads (4 min/week); 14-day free trial of entry tier; paid tiers unlock unlimited video, wearable integration, psychometric modules, and health insights.",
+      "revenue_streams": [
+        "Entry tier AED 59–69/month (or AED 599–699/year prepay, 15–17% discount)",
+        "Premium health-led tier AED 99/month (or AED 999/year prepay)",
+        "In-app purchases for test packs / video quota overrides",
+        "Annual commit discount to reduce churn"
+      ],
+      "pros": [
+        "No academy dependency",
+        "Global scalability through app stores",
+        "Player-portable — survives academy churn"
+      ],
+      "cons": [
+        "CAC pressure — FIFA 2026 / 2034 narratives help but incumbents (Grintafy, SportMob, Kooora at 25M MAU) dominate Arabic-language consumer attention",
+        "Apple/Google take 15–30% cut",
+        "Conversion rates typically 2–5% in sports D2C *[assumption]*"
+      ],
+      "fit_for_uae_launch": "medium",
+      "fit_for_global_expansion": "high",
+      "example_companies_using_this": [
+        "STATSports APEX Athlete Series",
+        "Playermaker D2C",
+        "Trace"
+      ],
+      "pricing_anchors": {
+        "free_tier": "limited tests + 4 min/week video upload, no wearable pairing",
+        "free_trial": "14 days of entry tier on signup",
+        "entry_tier_aed_month": "59–69",
+        "premium_tier_aed_month": "99",
+        "retired_tier_note": "AED 39/month tier retired after unit-economics stress test — contribution margin collapsed below ~AED 210/user/year and LTV/CAC ratio dropped below 2x at realistic CAC"
+      },
+      "unit_economics": {
+        "entry_tier": {
+          "arpu_month_aed": "65 (midpoint)",
+          "arpu_year_aed": "780 or 649 prepay",
+          "gross_margin_percent_assumption": "50 (CV inference heavier per-unit + 5–7% payment processing)",
+          "cac_per_user_aed_assumption": "120 (META/Google blended @ AED 3–6 CPI × 30–60x conversion factor in MENA sports)",
+          "payback_months": "~4 if churn under 7% monthly",
+          "annual_churn_percent_assumption": "45 (sports D2C typical)",
+          "ltv_aed": "~867",
+          "ltv_to_cac_ratio": "~7"
+        },
+        "premium_tier": {
+          "arpu_month_aed": "99",
+          "arpu_year_aed": "1188 or 999 prepay",
+          "gross_margin_percent_assumption": "55 (same base + wearable middleware variable cost)",
+          "cac_per_user_aed_assumption": "180",
+          "payback_months": "~4 if churn under 5%",
+          "annual_churn_percent_assumption": "40",
+          "ltv_aed": "~1633",
+          "ltv_to_cac_ratio": "~9"
+        },
+        "validation_required": "Phase 0 CAC benchmark experiment on META/TikTok with a 2–4 week budget (AED 15–25k) to validate the AED 120 / AED 180 CAC assumption in MENA sports context"
+      }
+    },
+    {
+      "model_name": "Federation license",
+      "description": "National/regional federation licenses platform across its affiliated clubs and academies as part of talent-development infrastructure.",
+      "revenue_streams": [
+        "Multi-year federation contract (USD 150k–1.5M/year per federation *[assumption — anchored on Kitman Labs federation deals and FIFA Forward grant sizes]*)",
+        "Per-player fee passthrough",
+        "Training/education services alongside platform"
+      ],
+      "pros": [
+        "Single contract unlocks entire country/academy pipeline",
+        "Defensive moat — federations rarely switch vendors",
+        "FIFA TDS is a USD 200M fund directly supporting member associations on tech"
+      ],
+      "cons": [
+        "Sales cycles 18–30 months",
+        "Competing with Kitman Labs (PL, MLS, WSL), Globant (SPL digital ops), FIFA Connect (free to MAs under Forward)",
+        "Political dimension at federation level"
+      ],
+      "fit_for_uae_launch": "medium",
+      "fit_for_global_expansion": "medium",
+      "example_companies_using_this": [
+        "Kitman Labs",
+        "Globant (SPL)",
+        "Hudl Wyscout"
+      ]
+    },
+    {
+      "model_name": "Hybrid (B2B2C academy + D2C freemium)",
+      "description": "Run both motions in parallel. Academy is the paid primary channel; D2C freemium is the acquisition engine and brand layer.",
+      "revenue_streams": [
+        "All of the above at once",
+        "Cross-subsidy — D2C feeds academy leads; academy data powers D2C benchmarking"
+      ],
+      "pros": [
+        "Natural fit for Project Midfield's three-module structure (tests + video + health)",
+        "Downside-protected if one channel slows",
+        "Strongest investor narrative: both LTV curves documented"
+      ],
+      "cons": [
+        "Twice the GTM complexity early",
+        "Risk of under-resourcing one side",
+        "Requires clarity on pricing segmentation to avoid cannibalization"
+      ],
+      "fit_for_uae_launch": "high",
+      "fit_for_global_expansion": "high",
+      "example_companies_using_this": [
+        "STATSports (pro + APEX D2C)",
+        "Catapult (Vector + One)",
+        "TOCA (facility + MyTOCA)"
+      ],
+      "unit_economics_reference": "See business_model_options[0] (B2B2C academy) and business_model_options[1] (D2C freemium) for channel-level unit economics. Blended Phase 1 base case: AED 165–240k ARR; stretch AED 510–660k.",
+      "pricing_anchors": {
+        "academy": "See business_model_options[0].pricing_anchors",
+        "d2c": "See business_model_options[1].pricing_anchors",
+        "note": "The AED 39 D2C tier in earlier drafts has been retired; entry is AED 59–69."
+      }
+    },
+    {
+      "model_name": "Equipment/wearable OEM partnership",
+      "description": "Bundle Midfield software with a boot, ball, or wearable OEM's hardware (Nike, Adidas, Puma, Whoop, Garmin).",
+      "revenue_streams": [
+        "Revenue share per activated unit",
+        "SDK licensing to OEM",
+        "Co-branded subscription tier"
+      ],
+      "pros": [
+        "Zero CAC through OEM distribution",
+        "Precedent: Nike + Sportable + WSL 2025 deal",
+        "Hardware-standardization handled by OEM"
+      ],
+      "cons": [
+        "OEM may own data, not Midfield",
+        "Contractual dependency on single partner",
+        "Slow deal cycles"
+      ],
+      "fit_for_uae_launch": "low",
+      "fit_for_global_expansion": "medium",
+      "example_companies_using_this": [
+        "Sportable (Nike)",
+        "Playermaker + CITYPLAY"
+      ]
+    },
+    {
+      "model_name": "B2B2G (government/federation + ministry)",
+      "description": "Sell into government sports bodies or ministries as part of national talent-development infrastructure. Overlay on B2B2C.",
+      "revenue_streams": [
+        "Government contract (multi-year, milestone-based)",
+        "Per-participant fee passthrough",
+        "Training/education services"
+      ],
+      "pros": [
+        "Vision 2030 tailwind in Saudi; UAE Ministry of Sports Digital Transformation platform (March 2025); Dubai Sports Sector Strategic Plan 2033 (November 2025)",
+        "Non-dilutive funding channel",
+        "Defensive incumbency"
+      ],
+      "cons": [
+        "Procurement complexity",
+        "Exclusivity expectations",
+        "Risk of political change resetting contracts"
+      ],
+      "fit_for_uae_launch": "medium",
+      "fit_for_global_expansion": "low (outside Gulf and India)",
+      "example_companies_using_this": [
+        "Globant (SPL)",
+        "Kitman Labs (MLS)",
+        "Grintafy (SAFF)"
+      ]
+    }
+  ],
+  "partnership_opportunities": [
+    {
+      "partner_type": "academy (UAE)",
+      "specific_candidates": [
+        "LaLiga Academy UAE (1,000+ players, Dubai + Abu Dhabi)",
+        "Juventus Academy Dubai/Sharjah (1,500+ players/year)",
+        "Manchester City Football Schools at Al Jazira Club (launched June 2025, ages 6–9)",
+        "Barcelona Academy Dubai",
+        "Real Madrid Foundation Dubai",
+        "Al Wasl Youth / Al Ain Youth / Shabab Al Ahli / Al Nasr Academy (domestic Pro League affiliates)",
+        "Mohammed bin Zayed Football Academy (Abu Dhabi)"
+      ],
+      "value_exchange": "Midfield provides free pilot for 3 months with coach dashboards + player-engagement boost; academy provides data rights (aggregated), co-branded launch, 200+ player cohort. Post-pilot: AED 45–80/player/month paid tier.",
+      "priority": "high",
+      "pipeline_status": "Named",
+      "pipeline_status_note": "Named — no warm intro confirmed as of 2026-04-19. Planning assumption: pre-revenue brand converts 10–15% of Named partners to Paying within 12 months *[assumption]*."
+    },
+    {
+      "partner_type": "federation (UAE)",
+      "specific_candidates": [
+        "UAE Football Association (AFC Gold Grassroots Recognition recipient 2025)",
+        "Dubai Sports Council (LEVEL UP Sports Tech Expo organizer)",
+        "Abu Dhabi Sports Council",
+        "UAE Ministry of Sports (Digital Transformation and Sports Innovation Platform March 2025)"
+      ],
+      "value_exchange": "Midfield provides safeguarding-compliant player-development infrastructure with ADGM DPR 2021 alignment; UAE FA provides endorsement, school-football channel access (up to ~12,000 players via Dubai Open Football Academies Championship 2025).",
+      "priority": "high",
+      "pipeline_status": "Named",
+      "pipeline_status_note": "Named — no warm intro confirmed as of 2026-04-19. Planning assumption: pre-revenue brand converts 10–15% of Named partners to Paying within 12 months *[assumption]*."
+    },
+    {
+      "partner_type": "federation (Saudi)",
+      "specific_candidates": [
+        "Saudi Arabian Football Federation (SAFF) — partnered with Grintafy; approach via partnership-with-Grintafy path",
+        "Saudi Sports Tech Accelerator (Saudi Electronic University, 12-week program)",
+        "Mahd Academy (now 16 branches across 13 provinces as of May 2025)",
+        "King Salman International Sports University (research partnership for psychometric validation)",
+        "Saudi Pro League (Globant is digital ops vendor — integration opportunity at player-development layer)"
+      ],
+      "value_exchange": "Midfield provides measurement/health layer under Grintafy's discovery layer (per Grintafy memo); Mahd supplies elite-youth pilot cohort and Vision 2030 endorsement narrative.",
+      "priority": "high",
+      "pipeline_status": "Named",
+      "pipeline_status_note": "Named — no warm intro confirmed as of 2026-04-19. Planning assumption: pre-revenue brand converts 10–15% of Named partners to Paying within 12 months *[assumption]*."
+    },
+    {
+      "partner_type": "federation (Qatar)",
+      "specific_candidates": [
+        "Aspire Academy (currently partnered with Fitogether/OHCOACH and Qatar Player App)",
+        "Qatar Football Association",
+        "Qatar Stars League"
+      ],
+      "value_exchange": "Aspire already has a wearable-optical hybrid partner (Fitogether); Midfield positions as complementary performance-test + psychometric + health-insight layer, not tracking replacement.",
+      "priority": "medium",
+      "pipeline_status": "Named",
+      "pipeline_status_note": "Named — no warm intro confirmed as of 2026-04-19. Planning assumption: pre-revenue brand converts 10–15% of Named partners to Paying within 12 months *[assumption]*."
+    },
+    {
+      "partner_type": "wearable OEM",
+      "specific_candidates": [
+        "Apple Health (HealthKit)",
+        "Google Health Connect",
+        "Whoop (Developer Platform)",
+        "Garmin Health (Health SDKs)",
+        "Oura Ring",
+        "Spike API / Terra / Open Wearables (unified-wearables middleware; reduces 4–10 week per-OEM approval to weeks)"
+      ],
+      "value_exchange": "Integrate read-only wearable data with explicit consent; surface player-relevant recovery/load metrics. Whoop and Oura APIs relatively easy; Garmin OAuth most complex. Use unified middleware to reduce OEM approval overhead.",
+      "priority": "high",
+      "pipeline_status": "Named",
+      "pipeline_status_note": "Named — no warm intro confirmed as of 2026-04-19. Planning assumption: pre-revenue brand converts 10–15% of Named partners to Paying within 12 months *[assumption]*."
+    },
+    {
+      "partner_type": "equipment brand",
+      "specific_candidates": [
+        "Nike (already sports-tech-active via WSL/Sportable)",
+        "Adidas",
+        "Puma",
+        "Anta (Chinese brand, Saudi-growing)",
+        "Landmark Group sports retail (Centrepoint, Max) — Grintafy co-investor"
+      ],
+      "value_exchange": "Co-marketing at player-activation events; equipment brand visibility; possible bundled-hardware D2C SKU once product stabilizes.",
+      "priority": "medium",
+      "pipeline_status": "Named",
+      "pipeline_status_note": "Named — no warm intro confirmed as of 2026-04-19. Planning assumption: pre-revenue brand converts 10–15% of Named partners to Paying within 12 months *[assumption]*."
+    },
+    {
+      "partner_type": "broadcaster / sports media",
+      "specific_candidates": [
+        "Kooora (Footballco, 25M MAU MENA)",
+        "BeIN Sports MENA",
+        "SSC (Saudi Sports Channels)",
+        "AD Sports",
+        "Dubai Sports"
+      ],
+      "value_exchange": "Content syndication of player stat cards and highlight reels; broadcaster earns incremental reach; Midfield gets consumer-discovery surface without paid acquisition.",
+      "priority": "medium",
+      "pipeline_status": "Named",
+      "pipeline_status_note": "Named — no warm intro confirmed as of 2026-04-19. Planning assumption: pre-revenue brand converts 10–15% of Named partners to Paying within 12 months *[assumption]*."
+    },
+    {
+      "partner_type": "strategic investor / ecosystem",
+      "specific_candidates": [
+        "Wa'ed Ventures (Aramco; Grintafy lead investor)",
+        "Mubadala Investment Company (UAE FA partner)",
+        "ADGM Venture Capital Fund Managers cluster",
+        "PIF sports-tech arm (indirect via Mahd/Qiddiya)",
+        "N3XT Sports (Riyadh office, Saudi Pro League digital transformation consultancy)"
+      ],
+      "value_exchange": "Strategic capital + federation warm-intro. Wa'ed is the most important warm-path to Grintafy CEO per Grintafy memo.",
+      "priority": "high",
+      "pipeline_status": "Named",
+      "pipeline_status_note": "Named — no warm intro confirmed as of 2026-04-19. Planning assumption: pre-revenue brand converts 10–15% of Named partners to Paying within 12 months *[assumption]*."
+    },
+    {
+      "partner_type": "scouting / pipeline partner",
+      "specific_candidates": [
+        "Grintafy (partnership-first per memo)",
+        "aiScout (non-conflicting if scope limited to non-UK tier-one clubs)",
+        "SkillCorner (infrastructure data partnership — player-data access initiative)"
+      ],
+      "value_exchange": "Midfield measurement layer feeds scouting surface; scouting partner provides distribution and scout-client pull.",
+      "priority": "high",
+      "pipeline_status": "Named",
+      "pipeline_status_note": "Named — no warm intro confirmed as of 2026-04-19. Planning assumption: pre-revenue brand converts 10–15% of Named partners to Paying within 12 months *[assumption]*."
+    }
+  ],
+  "regulatory_considerations": {
+    "uae_incorporation_options": [
+      "ADGM tech startup licence: USD ~700 (2-year fee holiday), post-holiday repricing to ~USD 8,000; USD 300 mandatory data protection fee. ADGM DPR 2021 is GDPR-aligned; September 2025 Substantial Public Interest Conditions Rules explicitly address safeguarding children and vulnerable individuals as lawful-basis condition — directly supports Midfield's minor-data use case. ADGM HealthTech cluster strategy. Preferred default.",
+      "DIFC Innovation Licence: USD 1,500/year for four years with waived incorporation fees; longer concession than ADGM; better Dubai-investor brand; DIFC Innovation Hub network useful for fintech/web3 exposure. Consider for Midfield only if Dubai founder presence or DIFC investor optics dominate.",
+      "Mainland (onshore): Direct UAE market access (no free-zone trading restriction). No common-law regime, subject to PDPL proper. Unlikely to be optimal given global ambition and common-law investor preference.",
+      "Hybrid structure: DIFC Innovation Hub licence (brand + investor network) with an ADGM data-handling subsidiary (common-law data protection + HealthTech cluster). Higher legal complexity and duplicate costs but captures both benefits. Worth legal diligence against sole ADGM option — not obviously superior.",
+      "twofour54 / Dubai Internet City / DMCC free zones: Workable but less mature on health-data specifics. Not recommended as primary."
+    ],
+    "data_protection": {
+      "uae_pdpl_notes": "UAE Federal Decree-Law 45/2021 (PDPL) entered into force 2 January 2022. As of Q1 2026, executive regulations not yet published; when published, organizations have 6 months to comply. PDPL has no explicit minor-specific provisions (minors treated as adult data subjects) — a material gap vs GDPR. Separately, ADGM DPR 2021 (if incorporated in ADGM free zone) provides GDPR-aligned minor and special-category handling framework, including the September 2025 Substantial Public Interest Conditions Rules which explicitly address children and vulnerable-individual safeguarding as lawful-basis conditions. **Key architectural call: incorporate in ADGM so the DPR 2021 + 2025 Rules apply, not the federal PDPL on minors.**",
+      "gdpr_for_global_users": "Age of digital consent 13–16 depending on member state: Sweden 13, Spain 14, France 15, Germany/Netherlands/Ireland/Poland 16. UK Children's Code adds stricter Age-Appropriate Design requirements for under-18 users. For Europe Phase 3: EU-resident hosting (AWS eu-central-1 or eu-west-1), EU-based DPO or representative under Article 27, localized DPAs per member state. Fines up to EUR 20M or 4% global revenue. Parental consent verification, not just box-tick, is now the 2025 compliance norm per Didomi guidance.",
+      "minor_data_considerations": "Core architectural decision: Midfield MUST design parental-consent-first flows from day one. Architect for the strictest regime (ADGM DPR 2021 + 2025 Rules + GDPR-K + Saudi PDPL sensitive data treatment) and backport to easier jurisdictions. Apple requires under-13s to be on Family Sharing; Whoop requires parental consent under 18 in many jurisdictions and blocks Healthspan under 18; Google Health Connect applies COPPA to under-13 in US and sensitive-data treatment globally. Garmin Connect restricts under-13 US / under-16 ROW. Functional implication: Midfield health module tiers must gracefully degrade for under-13, under-16, and under-18 users — three separate experience layers, not one. **This is a competitive moat, not a tax** — Grintafy has not architected for this, per its Web3 direction."
+    },
+    "health_data_specifics": "Classification per jurisdiction — **UAE**: governed by Federal Law 2/2019 on ICT in Health Fields, not PDPL (Art. 2(2) PDPL exempts health data under other legislation). Positioning matters — 'wellness performance insight' is a narrower regulatory exposure than 'medical data'. Keep health module positioning as wellness/performance, not medical, to avoid MDR-equivalent oversight. **Saudi**: PDPL classifies health data as Sensitive Data — stricter consent, lawful basis, and cross-border rules apply. SDAIA published Cross-Border Transfer Regulation August 2024 and Risk Assessment Guideline February 2025. Saudi residency expected for sensitive-data processing — use AWS me-central-2 (Riyadh) tenant at Saudi launch. **GDPR**: health data is Article 9 special category — explicit consent plus a lawful basis under Article 9(2). **India DPDP** (effective May 2027): verifiable parental consent for under-18 and explicit consent for health data; behavioral monitoring of children prohibited. Cross-border transfer: SDAIA has not published an adequate-country list — use SDAIA-approved SCCs; EU adequacy: UAE does not have GDPR adequacy yet, so EU→UAE transfers require SCCs or equivalent. Practical architecture: UAE/ADGM tenant as hub, Saudi me-central-2 tenant as spoke, EU tenant added at Phase 3 entry, India tenant at Phase 4."
+  },
+  "go_to_market_phases": [
+    {
+      "phase": "0 — Foundations",
+      "duration_months": 3,
+      "objectives": [
+        "ADGM tech-license incorporation; DPO appointment; Data Protection Impact Assessment for minor + health data stack",
+        "Architect data infrastructure for parental-consent-first flows",
+        "Sign 3–5 academy LOIs in Dubai + Abu Dhabi",
+        "Apply to wearable OEM developer programs (Apple/Google/Whoop/Garmin/Oura) or via Spike/Terra middleware",
+        "Warm-intro to Grintafy CEO via Wa'ed Ventures or ADGM sports-cluster channels"
+      ],
+      "milestones": [
+        "ADGM entity live with DPO named",
+        "Alpha running on internal test data",
+        "3+ signed academy LOIs",
+        "Data-residency architecture documented for UAE + Saudi + EU"
+      ]
+    },
+    {
+      "phase": "1 — UAE launch",
+      "duration_months": 9,
+      "objectives": [
+        "Launch B2B2C academy pilots with LaLiga Academy UAE, Juventus Academy Dubai/Sharjah, plus 1 domestic club academy (Al Wasl / Al Nasr / Shabab Al Ahli)",
+        "Ship D2C freemium app on iOS + Android",
+        "10,000 registered players by end-phase",
+        "Wearable-health module live with Apple/Google/Whoop (tier-1 integrations)",
+        "Open conversation with UAE FA for grassroots co-signed safeguarding framework"
+      ],
+      "milestones": [
+        "3 paying academy contracts at AED 45–80/player/month — ARR floor AED 400k–800k (assumes 3 academies, 200 players each, 12 months) *[assumption refined from launch plan]*",
+        "10,000 registered players",
+        "D30 retention 60%+ on performance testing (slightly relaxed from plan's 70%+)",
+        "Zero reportable data incidents; completion of external safeguarding audit"
+      ]
+    },
+    {
+      "phase": "2 — Saudi + tail GCC",
+      "duration_months": 9,
+      "objectives": [
+        "Apply to Saudi Sports Tech Accelerator as soft-landing",
+        "Open partnership pilot with Grintafy (API integration initially, per Grintafy memo Posture B)",
+        "Mahd Academy prestige pilot + King Salman Sports University psychometric research partnership",
+        "Saudi residency tenant live (AWS me-central-2 Riyadh) ahead of signups",
+        "Kuwait/Bahrain/Qatar open in parallel at light-touch B2B2C"
+      ],
+      "milestones": [
+        "40,000 registered players across Saudi + tail GCC",
+        "1 signed federation or Pro League pilot in Saudi",
+        "Saudi data-residency live, SDAIA-aligned cross-border SCCs in force",
+        "Net revenue run-rate AED 2–4M ARR *[assumption — launch plan figure, validated as order-of-magnitude correct against 3 academy contracts + D2C conversion]*"
+      ]
+    },
+    {
+      "phase": "3 — Europe",
+      "duration_months": 18,
+      "objectives": [
+        "Portugal-first entry via Benfica academy model; lower CAC, strong diaspora distribution",
+        "Netherlands second via Ajax De Toekomst and KNVB academy network",
+        "UK last — crowded by Hudl, Veo, Playermaker, aiScout",
+        "EU-resident hosting tenant live (AWS eu-central-1)",
+        "Article 27 EU representative appointed; member-state-specific DPAs"
+      ],
+      "milestones": [
+        "3 signed European academy contracts at EUR 15–30/player/month",
+        "First federation-licensing conversation opened (likely Portuguese FA or KNVB)",
+        "Germany/France localization live",
+        "Year 2 of Europe = EUR 1M+ ARR from region alone"
+      ],
+      "tripwire": {
+        "decision_month": 15,
+        "greenlight_if_all_true": [
+          "Phase 1 UAE ARR ≥ AED 275k (mid case) AND Phase 2 Saudi revenue run-rate ≥ AED 200k/month at Month 15",
+          "At least one European academy LOI signed (Benfica, Ajax, KNVB, or Portuguese FA — not a cold-outreach response)",
+          "Series A term sheet ≥ USD 8M at credible valuation OR strategic capital line from Mubadala / Wa'ed / Sony Sports / SkillCorner / Kitman Labs"
+        ],
+        "fallback_if_any_fails": "Phase 3-alt = Saudi-deepening (Mahd multi-site + SAFF federation-licence negotiation + UAE-Saudi ARR growth). Phase 4 Asia pulled forward into Month 24 if Asian strategic capital emerges in parallel."
+      }
+    },
+    {
+      "phase": "4 — Asia (India-first)",
+      "duration_months": 12,
+      "objectives": [
+        "India entry before DPDP Act compliance deadline (May 2027)",
+        "Partnership or acqui-hire conversation with StepOut given their IFL deal",
+        "ISL club academy pilots",
+        "Japan/Korea light touch via J-League / K-League academy networks; defer China"
+      ],
+      "milestones": [
+        "India residency tenant live; verifiable parental consent flow operational in 22 scheduled languages per DPDP",
+        "1 signed ISL or AFC partnership",
+        "India ARPU calibrated to USD 2–5/player/month",
+        "Decision point: acquire StepOut or compete"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "risk": "Regulatory fragmentation across UAE PDPL, ADGM DPR, Saudi PDPL, GDPR, DPDP — architectural debt if not designed for strictest layer up front",
+      "likelihood": "high",
+      "impact": "high",
+      "mitigation": "Architect once for ADGM DPR 2021 + GDPR-K + Saudi PDPL sensitive data; use SDAIA-approved SCCs; Saudi me-central-2 tenant before Saudi launch; parental-consent flow once, reused across jurisdictions. DPO appointed from Day 1. Architecture is table stakes, not a moat — a Series-A-funded competitor (Sony-STATSports, Catapult, well-resourced StepOut) can replicate parental consent + age-gating + tenant partitioning + SDAIA SCCs + GDPR-K in 2–3 quarters. The durable moat is the safeguarding relationships the architecture unlocks: UAE FA safeguarding co-sign, Mahd Academy endorsement, SAFF federation trust, academy-director relationships. Land these in Phase 1, not Phase 2. Treat compliance as the gate to relationships, not as the moat itself."
+    },
+    {
+      "risk": "Grintafy pre-empts Saudi before Phase 2 or acquires competitor instead",
+      "likelihood": "medium",
+      "impact": "high",
+      "mitigation": "Per Grintafy memo Posture B — approach in Phase 0/1 for partnership; API integration in Phase 1 sets relationship; tripwire clauses from memo remain intact. Prepare Posture A (compete) contingency in parallel."
+    },
+    {
+      "risk": "Sony-STATSports bundle reshapes elite tier and squeezes category pricing downward",
+      "likelihood": "medium",
+      "impact": "medium",
+      "mitigation": "Midfield is not elite-tier. Own the academy + D2C player layer explicitly. Do not price or feature against Catapult/STATSports. Use Sony-STATSports as category-validation story with investors."
+    },
+    {
+      "risk": "SkillCorner USD 60M fuels expansion that crowds out infrastructure-layer partnerships",
+      "likelihood": "low",
+      "impact": "medium",
+      "mitigation": "SkillCorner's player-data access policy and B2B-only focus actually opens partnership — SkillCorner as CV-infrastructure partner rather than competitor. Approach pre-emptively in Phase 1."
+    },
+    {
+      "risk": "Wearable OEM developer access revoked (Apple/Google) or T&C change blocks minor data",
+      "likelihood": "low",
+      "impact": "high",
+      "mitigation": "Integrate 4+ OEMs at launch (Apple, Google, Whoop, Garmin, Oura). Use unified middleware (Spike / Terra / Open Wearables) to reduce single-OEM dependency. Architecture graceful degradation to 'no-wearable' mode."
+    },
+    {
+      "risk": "CV model accuracy lags competitor baselines or becomes table-stakes commodity",
+      "likelihood": "medium",
+      "impact": "high",
+      "mitigation": "Per launch plan — fall back to SkillCorner or Fluendo API rather than reinvent. Differentiate on integration (tests + video + health) not CV accuracy in isolation."
+    },
+    {
+      "risk": "Academy pilot-end churn at pilot expiration",
+      "likelihood": "high",
+      "impact": "medium",
+      "mitigation": "Price pilots below replacement cost; lock in multi-academy case studies before moving to market price; quarterly check-ins with academy leadership; safeguarding/coaching-value stories at renewal."
+    },
+    {
+      "risk": "Currency volatility (AED/SAR pegged; EUR/INR/KRW floating)",
+      "likelihood": "medium",
+      "impact": "low",
+      "mitigation": "Price in USD for EU/Asia contracts; review quarterly; consider EUR-denominated Europe contracts only for customers with EUR P&Ls."
+    },
+    {
+      "risk": "Minor data incident / safeguarding failure",
+      "likelihood": "low",
+      "impact": "critical",
+      "mitigation": "External safeguarding audit in Phase 1; insurance coverage; DPO from Day 1; formal incident response plan; explicit age-gating at signup with Apple/Google verification hooks. This single failure category can terminate the company — over-invest here."
+    },
+    {
+      "risk": "UAE PDPL executive regulations published with minor-specific rules that tighten the ADGM DPR baseline",
+      "likelihood": "medium",
+      "impact": "medium",
+      "mitigation": "Monitor UAE Data Office quarterly; the 6-month transition window after publication gives adequate remediation time if architecture is GDPR-K aligned already."
+    },
+    {
+      "risk": "Founder bandwidth at Phase 3 fork (Europe vs Asia)",
+      "likelihood": "high",
+      "impact": "high",
+      "mitigation": "Hire regional MD (Europe candidate: Portugal or Netherlands; Asia fallback: India) 6 months before Phase 3 entry. MD takes over Phase 3 execution while founders focus on Phase 2 → Phase 3 transition."
+    },
+    {
+      "risk": "Category funding downturn — sports analytics funding dropped 64.6% in 2025 per Tracxn",
+      "likelihood": "medium",
+      "impact": "high",
+      "mitigation": "Plan to reach ARR self-sustainability by Phase 2 end (~Month 18). Don't assume easy Series A. Target strategic investors (Wa'ed, Mubadala, Chiliz) whose mandate is non-financial (strategic position) in Phase 2. Cut burn if Phase 1 KPIs miss."
+    }
+  ],
+  "recommendations": [
+    "Incorporate in ADGM (tech startup licence, USD ~700 + USD 300 data protection fee) rather than DIFC — the September 2025 Substantial Public Interest Conditions Rules explicitly support safeguarding children as a lawful-basis condition, which is material for Midfield's minor-data exposure. Keep DIFC as a Plan B if investor optics demand it.",
+    "Architect once for the strictest data regime: ADGM DPR 2021 + September 2025 Rules + GDPR-K + Saudi PDPL sensitive data. Treat compliance as a competitive moat, not a tax. Grintafy's Web3 direction makes this Midfield's clearest structural advantage.",
+    "Launch B2B2C with 3 named UAE academies on a three-tier price ladder: PILOT AED 25–35/player/month for the first two academies (12-month convertible to market rate after two reference case studies land); MARKET AED 45–60 default thereafter; STRETCH AED 80 only for tier-one international brands (LaLiga, Juventus, Real Madrid Foundation, Manchester City). Targeted first cohort: LaLiga Academy UAE, Juventus Academy Dubai/Sharjah, one domestic Pro League affiliate (Al Wasl or Shabab Al Ahli). Parallel D2C: 14-day free trial → AED 59–69 entry → AED 99 Premium. The prior AED 39 D2C tier has been retired — contribution margin was too thin.",
+    "Do not reinvent CV infrastructure. Partner with SkillCorner or Fluendo at the infrastructure layer; differentiate at the integration + player-facing layer. SkillCorner's December 2025 Silversmith capital and player-data-access stance suggest a partnership-receptive posture.",
+    "Approach Grintafy in Phase 0 (Month 1–3) via Wa'ed Ventures warm intro. Start with API integration (Grintafy memo Posture B, option 1), earn the right to co-marketing MoU in Phase 1, revenue-share conversation in Phase 2. Prepare Posture A compete plan in parallel but do not default to it.",
+    "Integrate 4+ wearable OEMs at launch via unified middleware (Spike API or Terra). Do not build direct-to-OEM for each — Apple, Google, Whoop, Garmin, Oura approval cycles stack to 4–10 weeks each; middleware reduces this to a few weeks and de-risks single-OEM T&C changes.",
+    "Hold Phase 3 Europe as the preferred DIRECTION, but frame the DECISION as contingent on Series A close. Portugal first (Benfica model), Netherlands second (Ajax/KNVB), UK last (saturated). Europe entry adds ~USD 2–3M of burn on top of the USD 3–5M Phase 0–2 envelope, so greenlight at Month 15 requires a written tripwire: (i) Phase 1 ARR ≥ AED 275k mid-case and Phase 2 Saudi run-rate ≥ AED 200k/month, (ii) at least one European academy LOI signed, (iii) credible Series A term sheet ≥ USD 8M or strategic capital line from Mubadala, Wa'ed, Sony Sports, SkillCorner, or Kitman Labs. Tripwire miss = Saudi-deepening or Phase 4 Asia pull-forward.",
+    "Position the health module explicitly as wellness + performance insight, NOT as medical/clinical. This keeps it under UAE Federal Law 2/2019 for ICT-in-Health rather than medical-device regimes, and avoids MDR-adjacent oversight in Europe. Founders must commit to this positioning at Board level in Phase 0.",
+    "Budget for regional MD hire 6 months before Phase 3 entry. Europe MD candidate: Portuguese or Dutch background, ex-academy director, English + local language fluent. Do not let founders try to run Europe remotely from UAE.",
+    "Define 'ARR self-sustainability by Month 18' in dirhams of monthly burn BEFORE Phase 0 closes. Working definition: monthly ARR covers product + DPO + 1 commercial + 1 engineer + ADGM overhead ≈ AED 180k/month gross burn, implying a steady-state AED 2.2M ARR target. At Phase 1 base case (AED 165–240k ARR) this is clearly not yet hit — which is why Phase 2 Saudi and the Series A conversation matter. Do not plan Series A on easy money given 64.6% YoY category funding compression. Target strategic investors whose mandate is non-financial (Wa'ed, Mubadala, Chiliz, PIF sports arm, Landmark Group retail).",
+    "Open federation-licensing conversation with UAE FA in Phase 1 even if conclusion is 'not yet' — it positions Midfield as a safeguarding-first domestic partner and creates a pre-empted story vs Grintafy in Saudi. UAE FA's 2025 AFC Gold Grassroots Recognition means the safeguarding narrative resonates internally.",
+    "Add women's football as a product tier, not an afterthought. Saudi Women's Premier League + 77,000 girls in SAFF school league + WSL's Kitman Labs + Nike/Sportable deployment make this a commercial segment from Phase 1. Price accordingly — the gender data gap is also a differentiation wedge against competitors that are men's-default."
+  ],
+  "open_questions_for_founders": [
+    "Confirm health-module positioning: 'wellness performance insight' (narrower regulatory surface) or 'clinical-grade health data' (requires MDR/MDA-adjacent handling in Europe)? This is a Board-level decision needed in Phase 0.",
+    "Capital envelope for Phases 0–2: USD 3–5M per launch plan assumption. Is there warm path to Wa'ed Ventures, Mubadala, or ADGM sports-cluster ecosystem to anchor the seed? If not, the Saudi direct-subsidiary option in Phase 2 gets dropped for Saudi Sports Tech Accelerator soft-landing only.",
+    "Founder team anchor in Saudi: present, or hire a Saudi country manager before Month 9? Impacts Phase 2 Grintafy partnership dynamics and Mahd/SAFF introductions.",
+    "Willingness to cede scouting revenue permanently in exchange for Grintafy partnership? This is a binary in the next 12 months.",
+    "Willingness to accept a strategic European investor in Phase 2 if it forces Europe-first at the Phase 3 fork? The launch plan recommends Europe anyway — this lowers the cost of accepting.",
+    "Women's football: is it a from-Day-1 product tier, or a Phase 2 bolt-on? The WSL + SAFF girls' league momentum argues Day 1; product scope argues Phase 2. Decide and resource accordingly.",
+    "Hardware in or out of scope? Midfield's three-module concept is software-first, but equipment-brand partnerships (Playermaker-style boot sensor, connected-ball) could accelerate D2C. Whether to go there is a strategic capital-allocation call.",
+    "Pricing segmentation: single AED 39/month D2C tier, or freemium + tiered (AED 39 / AED 69 / AED 99) from launch? Launch plan assumes freemium shadow; validating conversion mechanics in Phase 0 alpha is cheap and high-value.",
+    "MENA women's football exposure — will founders allocate Phase 1 cohort capacity to Saudi Schools League (77,000 girls) or UAE women's clubs as pilot segment? Distinct data and safeguarding requirements apply.",
+    "Is StepOut a Phase 4 partner, acqui-hire target, or competitor? Asia entry sequencing depends on this; worth a light diligence contact before Phase 3 is even live."
+  ],
+  "sources": [
+    {
+      "title": "ADGM Data Protection Regulations 2021 Guidance Part 1",
+      "url": "https://assets.adgm.com/download/assets/ADGM+DPR+2021+Guidance+Part+1.pdf/b65534b2595411ef82c5a27efcbde115",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "ADGM Enacts New Substantial Public Interest Rules Under DPR 2021",
+      "url": "https://www.adgm.com/media/announcements/adgm-enacts-new-substantial-public-interest-rules-under-data-protection-regulations-2021",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "ADGM vs DIFC tech startup licenses",
+      "url": "https://10leaves.ae/publications/difc/difc-adgm-tech-startup-licenses",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "DPTC unpacking DIFC vs ADGM licenses costs 2025",
+      "url": "https://dptc.ae/blog/unpacking-difc-vs-adgm-your-guide-to-licenses-costs-and-tax-benefits",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "GCG DIFC vs ADGM 2025",
+      "url": "https://gcg-structuring.com/difc-vs-adgm/",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "UAE PDPL Federal Decree-Law 45 of 2021 overview",
+      "url": "https://securiti.ai/uae-personal-data-protection-law/",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "UAE PDPL minors treatment - DLA Piper",
+      "url": "https://www.dlapiperdataprotection.com/countries/uae-general/law.html",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Chambers UAE Data Protection 2025",
+      "url": "https://practiceguides.chambers.com/practice-guides/data-protection-privacy-2025/uae/trends-and-developments/O20241",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "UAE Federal Law 2/2019 Health ICT and PDPL interaction - Baker McKenzie",
+      "url": "https://resourcehub.bakermckenzie.com/en/resources/global-data-and-cyber-handbook/emea/uae/topics/legal-bases-for-processing-of-personal-data",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Saudi PDPL cross-border data transfer SDAIA 2025 - ITIF",
+      "url": "https://itif.org/publications/2025/06/09/saudi-arabia-cross-border-data-transfer-regulation/",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Saudi Arabia cross-border data transfers framework - Dentons",
+      "url": "https://www.dentons.com/en/insights/alerts/2025/may/15/saudi-arabias-framework-for-cross-border-data-transfers",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Saudi PDPL Risk Assessment Guidelines February 2025 - Clyde & Co",
+      "url": "https://www.clydeco.com/en/insights/2025/03/update-on-saudi-arabia-risk-assessment-guidelines",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "SDAIA Risk Assessment Guidelines for Cross-Border Transfers - COMPLYAN",
+      "url": "https://complyan.com/sdaia-pdpl-series-part-2-risk-assessment-guidelines-for-transferring-data-outside-the-kingdom/",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Saudi Arabia's Framework Overview - Hala Privacy",
+      "url": "https://halaprivacy.com/what-is-pdpl/",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "GDPR Article 8 - Children's consent",
+      "url": "https://gdpr-info.eu/art-8-gdpr/",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Didomi - Privacy laws underage consumers 2025",
+      "url": "https://www.didomi.io/blog/privacy-laws-underage-consumers",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "India DPDP Act 2023 EY guide",
+      "url": "https://www.ey.com/en_in/insights/cybersecurity/decoding-the-digital-personal-data-protection-act-2023",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "DPDPA FAQ India",
+      "url": "https://www.dpdpa.com/dpdpa-faq.html",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Apple HealthKit - protecting user privacy",
+      "url": "https://developer.apple.com/documentation/healthkit/protecting-user-privacy",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Apple Family Sharing for children",
+      "url": "https://support.apple.com/en-us/102033",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Apple minors age verification 2025 app developer requirements",
+      "url": "https://www.venable.com/insights/publications/2025/12/new-app-developer-compliance-requirements",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "WHOOP Terms of Use",
+      "url": "https://www.whoop.com/us/en/whoop-terms-of-use/",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "WHOOP Developer Platform",
+      "url": "https://developer.whoop.com/",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Google Fit Developer and User Data Policy",
+      "url": "https://developers.google.com/fit/policy",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Google Health Connect privacy plan",
+      "url": "https://developer.android.com/health-and-fitness/guides/health-connect/plan/user-privacy",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Garmin Connect minimum age requirement",
+      "url": "https://support.garmin.com/en-US/?faq=x3vvRMBY2A4UGgK7y1eGV9",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Garmin Health SDK overview",
+      "url": "https://developer.garmin.com/health-sdk/",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Hudl Club Football Pricing",
+      "url": "https://www.hudl.com/pricing/club/hudl/football",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Hudl revenue 2024 Latka",
+      "url": "https://getlatka.com/companies/hudl",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Hudl acquires Wyscout 2019",
+      "url": "https://www.hudl.com/blog/the-inside-view-of-hudls-wyscout-acquisition",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Veo Pricing",
+      "url": "https://www.veo.com/en-us/pricing",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Veo revenue 2025 Latka",
+      "url": "https://getlatka.com/companies/veo.co",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Veo Series C $80M 2022",
+      "url": "https://www.thesaasnews.com/news/veo-raises-80-million-in-series-c",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Veo-Sportify-Grintafy partnership",
+      "url": "https://www.veo.com/en-us/article/veo-technologies-partners-with-sportify-grintafy",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Pixellot raises $35M 2025",
+      "url": "https://youthsportsbusinessreport.com/pixellot-raises-35m-to-scale-ai-powered-game-capture-across-youth-and-high-school-sports/",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Pixellot revenue growth 2024-2025",
+      "url": "https://getlatka.com/companies/pixellot.tv",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Catapult One pricing",
+      "url": "https://us-store.catapultsports.com/products/catapult-one-team-football",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Catapult FY25 revenue and customer count",
+      "url": "https://pitchbook.com/profiles/company/56236-96",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Catapult 2024 Annual Report",
+      "url": "https://www.catapult.com/wp-content/uploads/2024/07/AR24-Final-web.pdf",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "STATSports APEX Athlete Series",
+      "url": "https://statsports.com/apex-athlete-series",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Sony acquires STATSports October 2025",
+      "url": "https://www.sony.co.jp/en/news-release/202510/25-037E/",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Sony-STATSports deal ~$85M",
+      "url": "https://regensports.substack.com/p/sports-tech-weekly-sony-acquires",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Playermaker 2.0 subscription terms",
+      "url": "https://playermakersupport.zendesk.com/hc/en-us/articles/5757768436497-Playermaker-s-subscription-terms",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Playermaker pricing reviews 2025",
+      "url": "https://www.accessnewswire.com/newsroom/en/sports-leisure-and-entertainment/playermaker-reviews-2025-honest-pros-cons-complaints-pricing-and-i-1090449",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "SkillCorner $60M growth investment December 2025",
+      "url": "https://www.businesswire.com/news/home/20251217177227/en/SkillCorner-Announces-$60-Million-Growth-Investment-from-Silversmith-Capital-Partners",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "SkillCorner player data access policy",
+      "url": "https://skillcorner.com/us/articles/player-data-access",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "SkillCorner company 2025 business update",
+      "url": "https://skillcorner.com/us/articles/business-update-2025",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "aiScout six-figure club license CNN March 2024",
+      "url": "https://www.cnn.com/2024/03/01/tech/aiscout-app-soccer-scouting-spc-intl",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "aiScout MLS partnership",
+      "url": "https://www.mlssoccer.com/news/major-league-soccer-and-ai-io-announce-partnership-to-provide-all-players-with-a",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Kitman Labs WSL deal September 2025",
+      "url": "https://www.kitmanlabs.com/news/player-welfare-care-and-development-infrastructure-for-wsl/",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Kitman Labs MLS expansion April 2025",
+      "url": "https://www.insideworldfootball.com/2025/04/17/mls-bets-kitman-labs-partnership-modernise-player-development/",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Trace youth soccer subscription pricing",
+      "url": "https://www.reeplayer.com/blog/youth-soccer-camera-comparison-2025-reeplayer-vs-veo-vs-trace-complete-buyer-s-guide",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Grintafy seed round MENAbytes",
+      "url": "https://www.menabytes.com/grintafy-seed/",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Grintafy Sevilla FC strategic agreement",
+      "url": "https://sevillafcacademy.com/en/sevilla-fc-and-grintafy-announce-a-strategic-agreement-for-the-development-of-football-talent-in-saudi-arabia/",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Grintafy PitchBook profile",
+      "url": "https://pitchbook.com/profiles/company/434902-51",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Saudi sports market $22B by 2030 Arab News",
+      "url": "https://www.arabnews.com/node/2583622/business-economy",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Saudi 2024-2025 $453M sports allocation",
+      "url": "https://www.arabnews.com/node/2581501/amp",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "PIF $51B in sports since 2016 - SPA",
+      "url": "https://www.spa.gov.sa/en/N2351539",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Saudi Pro League Globant partnership May 2025",
+      "url": "https://www.globant.com/news/globant-partners-saudi-pro-league",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Mahd Academy 16 branches expansion May 2025",
+      "url": "https://spa.gov.sa/en/N2368545",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Mahd Academy Atletico Madrid partnership",
+      "url": "https://mahd.gov.sa/en",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Saudi women's football development NEOM",
+      "url": "https://www.neom.com/en-us/newsroom/pioneering-change-womens-football-in-saudia-arabia",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Saudi Sports Tech Accelerator SEU program",
+      "url": "https://sportstechaccelerator.seu.edu.sa/en/start-up",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "UAE FA AFC Gold Grassroots Recognition 2025 Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/United_Arab_Emirates_Football_Association",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Dubai Open Football Academies Championship 2025",
+      "url": "https://magnav.ae/global-football-academies-in-the-united-arab-emirates/",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "LEVEL UP Sports Tech Innovation Expo Dubai 2025",
+      "url": "https://www.mediaoffice.ae/en/news/2025/august/31-08/dubai-launches-level-up-sports-tech-innovation-expo",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Dubai Sports Sector Strategic Plan 2033",
+      "url": "https://mediaoffice.ae/en/news/2025/november/13-11/mansoor-bin-mohammed-launches-dubai-sports-sector-strategic-plan-2033",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "UAE Ministry of Sports Digital Transformation Platform March 2025",
+      "url": "https://mediaoffice.ae/en/news/2025/march/27-03/ministry-of-sports-launches-digital-transformation-and-sports-innovation-platform",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Mubadala + UAE FA grassroots youth program",
+      "url": "https://www.mubadala.com/en/news/more-than-800-children-take-part-in-the-uae-football-association-and-mubadalas-inaugural-football",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Aspire Academy Fitogether OHCOACH partnership",
+      "url": "https://www.gulf-times.com/article/683643/qatar/aspire-academy-fitogether-kick-off-global-partnership",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Aspire Academy Qatar Player App 2024",
+      "url": "https://thepeninsulaqatar.com/article/30/10/2024/aspire-academy-ushers-in-new-era-of-football-technology-with-qatar-player-app",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Global sports analytics market MarketsandMarkets",
+      "url": "https://www.marketsandmarkets.com/Market-Reports/sports-analytics-market-35276513.html",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Fortune sports analytics market 2034 forecast",
+      "url": "https://www.fortunebusinessinsights.com/sports-analytics-market-102217",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "MEA sports technology market Grand View",
+      "url": "https://www.grandviewresearch.com/horizon/outlook/sports-technology-market/mea",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Saudi sports technology market Grand View",
+      "url": "https://www.grandviewresearch.com/horizon/outlook/sports-technology-market/saudi-arabia",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "UAE football market IMARC 2024-2033",
+      "url": "https://www.imarcgroup.com/uae-football-market",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Europe sports analytics market Market Data Forecast",
+      "url": "https://www.marketdataforecast.com/market-reports/europe-sports-analytics-market",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Youth sports M&A breakout 2025 Sportico",
+      "url": "https://www.sportico.com/business/finance/2025/youth-sports-breakout-mergers-acquisitions-1234879451/",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Sports analytics funding drop 2025 Tracxn",
+      "url": "https://tracxn.com/d/trending-business-models/startups-in-sports-analytics-platforms/__vgqfkTCpx44DITr6Q9Jeo725opDA3Tn1QamYDscxssw",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "FIFA Talent Development Scheme $200M fund",
+      "url": "https://inside.fifa.com/talent-development",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "FIFA Connect platform free for MAs",
+      "url": "https://inside.fifa.com/advancing-football/fifa-connect",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Football AI Pro FIFA Lenovo 2026",
+      "url": "https://news.lenovo.com/pressroom/press-releases/football-ai-pro-powers-intelligence-across-the-game/",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "WSL Sportable Nike connected ball 2025",
+      "url": "https://www.wslfootball.com/news/wsl-football-and-nike-launch-new-data-driven-era",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "StepOut x IFL partnership India",
+      "url": "https://www.stepout.ai/en/blog-post/stepout-x-ifl-powering-the-future-of-indian-football-with-ai-analytics",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Afriskaut 2.0 launch Viareggio 2025",
+      "url": "https://the49thstreet.com/afriskaut-future-of-african-football-scouting/",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Sports tech startups Saudi Arabia Tracxn",
+      "url": "https://tracxn.com/d/explore/sports-tech-startups-in-saudi-arabia/__p-pO6jJXDyiEVo3GtI3kMo8WmWtdaHZ0gGJBodr9Htc/companies",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Sports tech startups UAE Tracxn",
+      "url": "https://tracxn.com/d/explore/sports-tech-startups-in-united-arab-emirates/__FoMI4_iiaJyds5X7N-D7xs8HuP0y1vDF2jIRtJxkjLQ/companies",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Wearable integration unified APIs 2025 Momentum",
+      "url": "https://www.themomentum.ai/blog/integrating-wearable-technology-into-your-mobile-health-app",
+      "accessed_date": "2026-04-19"
+    },
+    {
+      "title": "Trace 3-year TCO $7,295 comparison",
+      "url": "https://www.reeplayer.com/blog/youth-soccer-camera-comparison-2025-reeplayer-vs-veo-vs-trace-complete-buyer-s-guide",
+      "accessed_date": "2026-04-19"
+    }
+  ],
+  "partnership_pipeline_legend": {
+    "stages": [
+      "Named",
+      "Warm intro identified",
+      "Conversation scheduled",
+      "LOI signed",
+      "Contract signed",
+      "Paying"
+    ],
+    "snapshot_date": "2026-04-19",
+    "current_snapshot": "All partners at Named. No warm-intro paths verified.",
+    "planning_conversion_rate_assumption": "10–15% of Named → Paying within 12 months for a pre-revenue brand",
+    "action_required": "Tag each partner with updated stage monthly. Land at least one UAE-FA warm intro within 30 days — safeguarding moat depends on the federation co-sign."
+  }
+}
